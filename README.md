@@ -51,10 +51,10 @@ const engineer: DeveloperProfile = {
 
 | Domain | Technologies & Frameworks |
 | :--- | :--- |
-| **Frontend Engineering** | `Svelte 5 (Runes)` • `SvelteKit 2` • `Next.js 15 (App Router)` • `React 19` • `TypeScript` • `Tailwind CSS` • `HTML5 / CSS3` |
+| **Frontend Engineering** | `Svelte 5 (Runes)` • `SvelteKit 2` • `Next.js 15 (App Router)` • `React 19` • `TypeScript` • `Tailwind CSS v4` • `Three.js` |
 | **Backend & Edge Services** | `Node.js` • `Deno` • `Cloudflare Workers / Pages` • `Express.js` • `Socket.IO` • `RESTful APIs` • `GraphQL` |
 | **Database & Caching** | `PostgreSQL` • `Supabase` • `Redis / Upstash` • `Prisma ORM` • `Edge Key-Value Stores` |
-| **AI & Computer Vision** | `Google Gemini API (Flash/Pro)` • `Google MediaPipe` • `Python` • `Prompt Engineering & Tool Calling` |
+| **AI & Computer Vision** | `Google Gemini API (Flash/Pro)` • `Google MediaPipe` • `Python` • `3D Humanoid VRM Rigging` |
 | **DevOps & Ecosystem** | `Vercel` • `Docker` • `Git & GitHub Actions` • `Vite` • `Postman` • `Linux / Bash / PowerShell` |
 
 ---
@@ -63,6 +63,19 @@ const engineer: DeveloperProfile = {
 
 <table>
   <tr>
+    <td width="50%" valign="top">
+      <h3 align="left">🧱 <a href="https://github.com/faridmarufprabowo2021/portofolio">3D Lego Neo-Brutalist Portfolio</a></h3>
+      <p><em>Tactile Interactive Portfolio with Physics Lanyard & 3D VRM Avatar</em></p>
+      <ul>
+        <li><b>Stack:</b> React 19, Three.js, React Three Fiber, Rapier Physics, VRM, Tailwind CSS v4, Vite</li>
+        <li><b>Architecture:</b> Physics-driven 3D student lanyard badge with procedural canvas textures, real-time gaze-tracking VRM 3D avatar, and tactile Lego kinetic styling.</li>
+        <li><b>Features:</b> Architectural case study modals, in-app vector CV viewer, and dual-theme Lego engine.</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/3D-Three.js%20%2B%20VRM-fa5d00?style=flat-square" />
+        <img src="https://img.shields.io/badge/Physics-Rapier-161b22?style=flat-square" />
+      </p>
+    </td>
     <td width="50%" valign="top">
       <h3 align="left">🌾 Harvest Anime</h3>
       <p><em>Modern High-Performance Anime & Manga Streaming Engine</em></p>
@@ -76,6 +89,8 @@ const engineer: DeveloperProfile = {
         <img src="https://img.shields.io/badge/Status-Active%20Production-161b22?style=flat-square" />
       </p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3 align="left">🕌 <a href="https://github.com/faridmarufprabowo2021/masjid-almaruf">Website Masjid AL-MA'RUF</a></h3>
       <p><em>Official Platform & Community Management Portal</em></p>
@@ -89,8 +104,6 @@ const engineer: DeveloperProfile = {
         <img src="https://img.shields.io/badge/Database-Supabase%20Postgres-161b22?style=flat-square" />
       </p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3 align="left">🤖 <a href="https://github.com/faridmarufprabowo2021/gemini-flash-api">Gemi-chan — Multimodal AI</a></h3>
       <p><em>Multimodal Conversational Bot with Gemini Flash API</em></p>
@@ -103,6 +116,8 @@ const engineer: DeveloperProfile = {
         <img src="https://img.shields.io/badge/Speed-Ultra%20Fast-161b22?style=flat-square" />
       </p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3 align="left">👁️ <a href="https://github.com/faridmarufprabowo2021/mediapipe-motion">MediaPipe Motion</a></h3>
       <p><em>Real-Time Computer Vision & Motion Tracking</em></p>
@@ -115,8 +130,6 @@ const engineer: DeveloperProfile = {
         <img src="https://img.shields.io/badge/Client--Side-Zero%20Latency-161b22?style=flat-square" />
       </p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3 align="left">⚡ <a href="https://github.com/faridmarufprabowo2021/anime-scraper-api">Anime Scraper API</a></h3>
       <p><em>High-Concurrency Edge Scraping & Streaming Engine</em></p>
@@ -126,17 +139,6 @@ const engineer: DeveloperProfile = {
       </ul>
       <p>
         <img src="https://img.shields.io/badge/Runtime-Deno%20%2F%20Workers-fa5d00?style=flat-square" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="left">🔒 <a href="https://github.com/faridmarufprabowo2021/secureexam-socket">SecureExam Realtime Socket</a></h3>
-      <p><em>Online Examination Anti-Cheat Telemetry Backbone</em></p>
-      <ul>
-        <li><b>Stack:</b> Socket.IO, Node.js, Express</li>
-        <li><b>Features:</b> Real-time student proctoring, blur/focus tab violation alerts, latency telemetry, and instant broadcast channels.</li>
-      </ul>
-      <p>
-        <img src="https://img.shields.io/badge/Realtime-Socket.IO-fa5d00?style=flat-square" />
       </p>
     </td>
   </tr>
@@ -178,8 +180,8 @@ const engineer: DeveloperProfile = {
     <img src="https://img.shields.io/badge/Email-Get%20in%20Touch-0d1117?style=for-the-badge&logo=gmail&logoColor=fa5d00" alt="Email" />
   </a>
   &nbsp;
-  <a href="https://github.com/faridmarufprabowo2021?tab=repositories">
-    <img src="https://img.shields.io/badge/Portfolio-Explore%20Projects-fa5d00?style=for-the-badge&logo=codeforces&logoColor=ffffff" alt="Projects" />
+  <a href="https://github.com/faridmarufprabowo2021/portofolio">
+    <img src="https://img.shields.io/badge/Portfolio-Interactive%203D-fa5d00?style=for-the-badge&logo=codeforces&logoColor=ffffff" alt="Portfolio" />
   </a>
 </div>
 
