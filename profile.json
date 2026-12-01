@@ -1,0 +1,244 @@
+{
+  "version": 1,
+  "login": "faridmarufprabowo2021",
+  "seed": "#FF5CA8",
+  "seedFromAvatar": false,
+  "scheme": "tonalSpot",
+  "motion": true,
+  "iconFill": true,
+  "order": [
+    "hero",
+    "socials",
+    "about",
+    "stack",
+    "projects",
+    "stats",
+    "streak",
+    "wave",
+    "buttons"
+  ],
+  "hidden": [],
+  "hero": {
+    "greeting": "Hi, I'm",
+    "name": "Farid Ma'ruf",
+    "subtitle": "Informatics Student @ UMS · Creative 3D Dev.\nBuilding interactive web, AI & campus tools.",
+    "typing": true,
+    "avatarShape": "cookie12",
+    "chips": [
+      {
+        "icon": "brand:typescript",
+        "label": "TypeScript"
+      },
+      {
+        "icon": "brand:nextdotjs",
+        "label": "Next.js"
+      },
+      {
+        "icon": "brand:threedotjs",
+        "label": "Three.js"
+      },
+      {
+        "icon": "brand:python",
+        "label": "Python"
+      }
+    ]
+  },
+  "socials": {
+    "items": [
+      {
+        "icon": "brand:gmail",
+        "url": "mailto:faridmarufprabowo2021@gmail.com"
+      },
+      {
+        "icon": "brand:github",
+        "url": "https://github.com/faridmarufprabowo2021"
+      }
+    ],
+    "variant": "chip",
+    "fill": "tonal",
+    "card": true
+  },
+  "about": {
+    "title": "About me",
+    "items": [
+      {
+        "icon": "school",
+        "label": "Informatics student @ Universitas Muhammadiyah Surakarta"
+      },
+      {
+        "icon": "deployed_code",
+        "label": "Crafting interactive 3D web experiences with Next.js & Three.js"
+      },
+      {
+        "icon": "psychology",
+        "label": "Exploring AI agents, RAG & real-time browser computer vision"
+      },
+      {
+        "icon": "palette",
+        "label": "Redesigning campus community sites & interactive learning tools"
+      }
+    ]
+  },
+  "stack": {
+    "title": "Tech stack",
+    "groups": [
+      {
+        "title": "Frontend & 3D",
+        "items": [
+          {
+            "icon": "brand:typescript",
+            "label": "TypeScript"
+          },
+          {
+            "icon": "brand:react",
+            "label": "React"
+          },
+          {
+            "icon": "brand:nextdotjs",
+            "label": "Next.js"
+          },
+          {
+            "icon": "brand:threedotjs",
+            "label": "Three.js"
+          },
+          {
+            "icon": "brand:tailwindcss",
+            "label": "Tailwind CSS"
+          },
+          {
+            "icon": "brand:svelte",
+            "label": "Svelte"
+          }
+        ]
+      },
+      {
+        "title": "Backend & AI",
+        "items": [
+          {
+            "icon": "brand:nodedotjs",
+            "label": "Node.js"
+          },
+          {
+            "icon": "brand:python",
+            "label": "Python"
+          },
+          {
+            "icon": "brand:postgresql",
+            "label": "PostgreSQL"
+          },
+          {
+            "icon": "brand:supabase",
+            "label": "Supabase"
+          },
+          {
+            "icon": "brand:prisma",
+            "label": "Prisma"
+          }
+        ]
+      },
+      {
+        "title": "Tools & Cloud",
+        "items": [
+          {
+            "icon": "brand:docker",
+            "label": "Docker"
+          },
+          {
+            "icon": "brand:cloudflare",
+            "label": "Cloudflare"
+          },
+          {
+            "icon": "brand:vercel",
+            "label": "Vercel"
+          },
+          {
+            "icon": "brand:git",
+            "label": "Git"
+          },
+          {
+            "icon": "brand:blender",
+            "label": "Blender"
+          }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "source": "manual",
+    "repos": [
+      "portofolio",
+      "fosti-ums-redesign",
+      "prisma-ums-redesign",
+      "mediapipe-motion",
+      "envguard",
+      "keuangan-sqlite-dashboard"
+    ],
+    "overrides": {
+      "portofolio": {
+        "icon": "deployed_code",
+        "shape": "cookie12",
+        "text": "Interactive 3D Lego Neo-Brutalist portfolio with Rapier physics, VRM avatar & Tailwind v4."
+      },
+      "fosti-ums-redesign": {
+        "icon": "widgets",
+        "shape": "clover",
+        "text": "FOSTI UMS website redesign in 3D Lego Neo-Brutalism with Three.js, Rapier & Next.js 16."
+      },
+      "prisma-ums-redesign": {
+        "icon": "palette",
+        "shape": "flower",
+        "text": "UKM PRISMA UMS redesign featuring Notion design system, Next.js 16, Framer Motion & GSAP."
+      },
+      "mediapipe-motion": {
+        "icon": "visibility",
+        "shape": "sunny",
+        "text": "Real-time body pose & motion detection running directly in the browser with WebGL."
+      },
+      "envguard": {
+        "icon": "terminal",
+        "shape": "gem",
+        "text": "Zero-dependency .env validator, linter, secret-safe differ & .env.example generator."
+      },
+      "keuangan-sqlite-dashboard": {
+        "icon": "dashboard",
+        "shape": "soft",
+        "text": "Precision financial dashboard OS backed by SQLite with clean anti-slop editorial UI."
+      }
+    },
+    "empty": "No description yet.",
+    "fork": "Fork"
+  },
+  "stats": {
+    "title": "GitHub activity",
+    "stars": "Stars earned",
+    "contributions": "Contributions this year",
+    "repos": "Public repos",
+    "followers": "Followers",
+    "calendar": "Last 21 days",
+    "weekdays": "SMTWTFS",
+    "languages": "Languages across my repositories",
+    "showLanguages": true
+  },
+  "streak": {
+    "title": "Streak",
+    "current": "Current streak",
+    "longest": "Longest this year",
+    "days": "days"
+  },
+  "buttons": {
+    "items": [
+      {
+        "icon": "rocket_launch",
+        "label": "FOSTI 3D Demo",
+        "url": "https://fosti-ums-redesign.vercel.app",
+        "style": "filled"
+      },
+      {
+        "icon": "book_2",
+        "label": "All repositories",
+        "url": "https://github.com/faridmarufprabowo2021?tab=repositories",
+        "style": "tonal"
+      }
+    ]
+  }
+}

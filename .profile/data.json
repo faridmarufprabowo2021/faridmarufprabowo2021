@@ -1,0 +1,388 @@
+{
+ "key": "93a14686",
+ "stars": 1,
+ "contributions": 278,
+ "repos": 25,
+ "followers": 2,
+ "languages": [
+  [
+   "TypeScript",
+   10226677
+  ],
+  [
+   "HTML",
+   2623334
+  ],
+  [
+   "Dart",
+   1903049
+  ],
+  [
+   "C#",
+   1515950
+  ],
+  [
+   "Svelte",
+   845207
+  ],
+  [
+   "Python",
+   597850
+  ],
+  [
+   "Kotlin",
+   401034
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 0,
+    "day": 15,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 16,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 17,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 18,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 19,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 20,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 21,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 22,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 23,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 24,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 25,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 26,
+    "today": false
+   },
+   {
+    "c": 7,
+    "day": 27,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 28,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 29,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 30,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 1,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null
+  ]
+ ],
+ "streak": {
+  "current": 0,
+  "longest": 10
+ },
+ "pins": [],
+ "all": [
+  {
+   "name": "portofolio",
+   "url": "https://github.com/faridmarufprabowo2021/portofolio",
+   "text": "Interactive 3D Lego Neo-Brutalist Portfolio - Built with React 19, Three.js, React Three Fiber, Rapier Physics, VRM Avatar & Tailwind CSS v4",
+   "fork": false,
+   "stars": 1,
+   "language": "TypeScript",
+   "topics": [
+    "3d-portfolio",
+    "lego",
+    "neo-brutalism",
+    "rapier-physics",
+    "react",
+    "react-three-fiber",
+    "tailwindcss",
+    "threejs",
+    "typescript",
+    "vite"
+   ]
+  },
+  {
+   "name": "envguard",
+   "url": "https://github.com/faridmarufprabowo2021/envguard",
+   "text": "Zero-dependency .env validator, linter, secret-safe differ, and .env.example generator",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "github-gardener",
+   "url": "https://github.com/faridmarufprabowo2021/github-gardener",
+   "text": "🌱 Automated GitHub Grass, Aesthetic Contribution Painter & Daily Dev Pulse",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "self-volta",
+   "url": "https://github.com/faridmarufprabowo2021/self-volta",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "Dart",
+   "topics": []
+  },
+  {
+   "name": "uas-gvr-video",
+   "url": "https://github.com/faridmarufprabowo2021/uas-gvr-video",
+   "text": "Video pembahasan GvRng soal 9-15 (dipakai situs uas-gvr)",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "latihan-eap",
+   "url": "https://github.com/faridmarufprabowo2021/latihan-eap",
+   "text": "Portal Belajar & Simulasi UTS English for Academic Purposes (EAP) Semester 1 Informatika UMS",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "keuangan-sqlite-dashboard",
+   "url": "https://github.com/faridmarufprabowo2021/keuangan-sqlite-dashboard",
+   "text": "Precision Financial Dashboard OS with SQLite backend - Built with Anti-Slop Design Taste",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "kepemimpinan-ums-study",
+   "url": "https://github.com/faridmarufprabowo2021/kepemimpinan-ums-study",
+   "text": "Interactive study guide for UMS Leadership and Interpersonal Communication midterm",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "kalkulus-ums-prep",
+   "url": "https://github.com/faridmarufprabowo2021/kalkulus-ums-prep",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "kalkulus-interaktif-ums",
+   "url": "https://github.com/faridmarufprabowo2021/kalkulus-interaktif-ums",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "cosmic-portfolio",
+   "url": "https://github.com/faridmarufprabowo2021/cosmic-portfolio",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "alice3-oop-material",
+   "url": "https://github.com/faridmarufprabowo2021/alice3-oop-material",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "harvest-anime-releases",
+   "url": "https://github.com/faridmarufprabowo2021/harvest-anime-releases",
+   "text": "Official public release builds and APKs for Harvest Anime Mobile",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "fosti-ums-redesign",
+   "url": "https://github.com/faridmarufprabowo2021/fosti-ums-redesign",
+   "text": "Redesign resmi website FOSTI UMS dengan Interactive 3D Lego Neo-Brutalism, Three.js, Rapier Physics, React Bits, Next.js 16, & Cloudflare Pages",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "reparasi-yuk",
+   "url": "https://github.com/faridmarufprabowo2021/reparasi-yuk",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "prisma-ums-redesign",
+   "url": "https://github.com/faridmarufprabowo2021/prisma-ums-redesign",
+   "text": "Redesign resmi website UKM PRISMA UMS dengan Notion Design System, Next.js 16, Framer Motion, GSAP, & Cloudflare Pages",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": [
+    "cloudflare-pages",
+    "framer-motion",
+    "gsap",
+    "nextjs",
+    "notion-style",
+    "react",
+    "research-portal",
+    "tailwindcss",
+    "ums",
+    "prisma-ums"
+   ]
+  },
+  {
+   "name": "cbt-ums",
+   "url": "https://github.com/faridmarufprabowo2021/cbt-ums",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "faridmarufprabowo2021",
+   "url": "https://github.com/faridmarufprabowo2021/faridmarufprabowo2021",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "anime-scraper-api",
+   "url": "https://github.com/faridmarufprabowo2021/anime-scraper-api",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "mediapipe-motion",
+   "url": "https://github.com/faridmarufprabowo2021/mediapipe-motion",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "aniverse",
+   "url": "https://github.com/faridmarufprabowo2021/aniverse",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "gemini-flash-api",
+   "url": "https://github.com/faridmarufprabowo2021/gemini-flash-api",
+   "text": "Gemi-chan - Multimodal Chatbot with Gemini Flash API",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "animeflix",
+   "url": "https://github.com/faridmarufprabowo2021/animeflix",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "masjid-almaruf",
+   "url": "https://github.com/faridmarufprabowo2021/masjid-almaruf",
+   "text": "Website Resmi Masjid AL-MA'RUF - Next.js 15, Supabase, Tailwind CSS",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "secureexam-socket",
+   "url": "https://github.com/faridmarufprabowo2021/secureexam-socket",
+   "text": "Socket.IO server for SecureExam realtime feature",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  }
+ ]
+}
