@@ -1,13 +1,13 @@
 {
- "key": "7a8a0d9d",
+ "key": "e92e11ed",
  "stars": 1,
- "contributions": 279,
- "repos": 25,
+ "contributions": 281,
+ "repos": 26,
  "followers": 2,
  "languages": [
   [
    "TypeScript",
-   3425057
+   3714421
   ],
   [
    "HTML",
@@ -19,11 +19,15 @@
   ],
   [
    "JavaScript",
-   228678
+   228772
+  ],
+  [
+   "Go",
+   184423
   ],
   [
    "CSS",
-   73491
+   76108
   ],
   [
    "Jupyter Notebook",
@@ -119,16 +123,20 @@
    {
     "c": 1,
     "day": 1,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 2,
     "today": true
    },
-   null,
    null,
    null,
    null
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 2,
   "longest": 10
  },
  "pins": [],
@@ -151,6 +159,26 @@
     "threejs",
     "typescript",
     "vite"
+   ]
+  },
+  {
+   "name": "civora",
+   "url": "https://github.com/faridmarufprabowo2021/civora",
+   "text": "CIVORA — Connected Civic Ecosystem: Smart Governance & Public Service platform uniting citizens, communities, volunteers, and authorities from issue reporting to verified collective action.",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": [
+    "civic-tech",
+    "golang",
+    "leaflet",
+    "nextjs",
+    "postgresql",
+    "public-service",
+    "smart-governance",
+    "tailwindcss",
+    "techcomfest",
+    "typescript"
    ]
   },
   {
