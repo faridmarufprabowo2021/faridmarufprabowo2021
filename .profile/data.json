@@ -1,17 +1,21 @@
 {
- "key": "8f250e87",
+ "key": "d892022c",
  "stars": 1,
- "contributions": 280,
- "repos": 26,
+ "contributions": 286,
+ "repos": 28,
  "followers": 3,
  "languages": [
   [
    "TypeScript",
-   3714421
+   4260429
   ],
   [
    "HTML",
    1835819
+  ],
+  [
+   "Go",
+   368846
   ],
   [
    "Python",
@@ -19,15 +23,11 @@
   ],
   [
    "JavaScript",
-   228772
-  ],
-  [
-   "Go",
-   184423
+   228866
   ],
   [
    "CSS",
-   76108
+   89979
   ],
   [
    "Jupyter Notebook",
@@ -123,16 +123,20 @@
    {
     "c": 0,
     "day": 8,
+    "today": false
+   },
+   {
+    "c": 6,
+    "day": 9,
     "today": true
    },
-   null,
    null,
    null,
    null
   ]
  ],
  "streak": {
-  "current": 0,
+  "current": 1,
   "longest": 10
  },
  "pins": [],
@@ -156,6 +160,24 @@
     "typescript",
     "vite"
    ]
+  },
+  {
+   "name": "civora-frontend",
+   "url": "https://github.com/faridmarufprabowo2021/civora-frontend",
+   "text": "CIVORA Connected Civic Ecosystem — Standalone Next.js 15 Frontend (Neo-Tactile Editorial UI/UX)",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "civora-backend",
+   "url": "https://github.com/faridmarufprabowo2021/civora-backend",
+   "text": "CIVORA Connected Civic Ecosystem — Standalone Go + Echo + GORM REST API Backend (Techcomfest 2027)",
+   "fork": false,
+   "stars": 0,
+   "language": "Go",
+   "topics": []
   },
   {
    "name": "civora",
