@@ -1,5 +1,5 @@
 {
- "key": "daf2832",
+ "key": "36e875b2",
  "stars": 1,
  "contributions": 288,
  "repos": 28,
@@ -133,14 +133,18 @@
    {
     "c": 0,
     "day": 10,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 11,
     "today": true
    },
-   null,
    null
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 0,
   "longest": 10
  },
  "pins": [],
