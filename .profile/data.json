@@ -1,17 +1,21 @@
 {
- "key": "a5283185",
+ "key": "92146191",
  "stars": 1,
- "contributions": 290,
- "repos": 28,
+ "contributions": 298,
+ "repos": 29,
  "followers": 3,
  "languages": [
   [
    "TypeScript",
-   4352214
+   4269735
   ],
   [
    "HTML",
-   1835819
+   1856135
+  ],
+  [
+   "JavaScript",
+   551265
   ],
   [
    "Go",
@@ -22,12 +26,8 @@
    331186
   ],
   [
-   "JavaScript",
-   228866
-  ],
-  [
    "CSS",
-   89979
+   196808
   ],
   [
    "Jupyter Notebook",
@@ -104,14 +104,14 @@
     "today": false
    },
    {
-    "c": 1,
+    "c": 2,
     "day": 12,
     "today": false
    }
   ],
   [
    {
-    "c": 1,
+    "c": 8,
     "day": 13,
     "today": true
    },
@@ -148,6 +148,15 @@
     "typescript",
     "vite"
    ]
+  },
+  {
+   "name": "civora-mockup",
+   "url": "https://github.com/faridmarufprabowo2021/civora-mockup",
+   "text": "CIVORA Mockup — Branch Farid (Audit UX, 3-Step Wizard, RBAC Wilayah & Layanan Nyata Semarang)",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
   },
   {
    "name": "civora-frontend",
