@@ -1,8 +1,8 @@
 {
- "key": "562f83da",
+ "key": "263a4284",
  "stars": 1,
- "contributions": 295,
- "repos": 29,
+ "contributions": 296,
+ "repos": 30,
  "followers": 3,
  "languages": [
   [
@@ -111,7 +111,7 @@
   ],
   [
    {
-    "c": 0,
+    "c": 1,
     "day": 20,
     "today": true
    },
@@ -124,7 +124,7 @@
   ]
  ],
  "streak": {
-  "current": 0,
+  "current": 1,
   "longest": 10
  },
  "pins": [],
@@ -148,6 +148,15 @@
     "typescript",
     "vite"
    ]
+  },
+  {
+   "name": "praktikum-modul-6-10-v2",
+   "url": "https://github.com/faridmarufprabowo2021/praktikum-modul-6-10-v2",
+   "text": "Praktikum Python Modul 06-10 v2 - buku praktikum interaktif (HTML/CSS/JS)",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
   },
   {
    "name": "civora-mockup",
