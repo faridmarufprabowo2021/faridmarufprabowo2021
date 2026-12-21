@@ -1,13 +1,13 @@
 {
- "key": "2255ae3",
+ "key": "cd0c4d70",
  "stars": 1,
- "contributions": 296,
- "repos": 30,
+ "contributions": 298,
+ "repos": 31,
  "followers": 3,
  "languages": [
   [
    "TypeScript",
-   4269735
+   4385021
   ],
   [
    "HTML",
@@ -15,19 +15,19 @@
   ],
   [
    "JavaScript",
-   551265
+   565767
+  ],
+  [
+   "Python",
+   461525
   ],
   [
    "Go",
    375365
   ],
   [
-   "Python",
-   331186
-  ],
-  [
    "CSS",
-   196808
+   239614
   ],
   [
    "Jupyter Notebook",
@@ -116,7 +116,7 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 2,
     "day": 21,
     "today": true
    },
@@ -128,7 +128,7 @@
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 2,
   "longest": 10
  },
  "pins": [],
@@ -152,6 +152,15 @@
     "typescript",
     "vite"
    ]
+  },
+  {
+   "name": "indomie-studio",
+   "url": "https://github.com/faridmarufprabowo2021/indomie-studio",
+   "text": "Indomie Studio: an unofficial Next.js fan concept with 3D flavor packaging and interactive cooking.",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
   },
   {
    "name": "praktikum-modul-6-10-v2",
